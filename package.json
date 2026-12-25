@@ -15,6 +15,6 @@
     "json2csv": "^5.0.1",
     "log-timestamp": "^0.3.0",
     "moment": "^2.25.3",
-    "node-html-parser": "^5.3.3"
+    "node-html-parser": "^9.0.20"
   }
 }
